@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">LogicCore</string>
+    <string name="subtitle_engine">CDCL · DRAT · HLL/MinHash · WAL</string>
+
+    <!-- Navigation -->
+    <string name="nav_solver">Risolutore</string>
+    <string name="nav_index">Indice</string>
+    <string name="nav_history">Cronologia</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_toggle_theme">Cambia tema chiaro/scuro</string>
+    <string name="cd_clear_input">Svuota campo</string>
+    <string name="cd_copy_proof">Copia prova DRAT</string>
+    <string name="cd_share_proof">Condividi prova DRAT</string>
+    <string name="cd_delete_item">Elimina elemento</string>
+    <string name="cd_rerun_solver">Carica nel risolutore</string>
+    <string name="cd_refresh_metrics">Aggiorna metriche</string>
+    <string name="cd_clear_db">Svuota database</string>
+    <string name="cd_search">Cerca</string>
+    <string name="cd_app_logo">Logo LogicCore</string>
+    <string name="cd_expand_toggle">Espandi o comprimi dettagli</string>
+
+    <!-- Solver screen -->
+    <string name="solver_mode_rules">Regole Simboliche</string>
+    <string name="solver_mode_dimacs">DIMACS CNF</string>
+    <string name="solver_rules_label">Sistema di regole</string>
+    <string name="solver_rules_hint">Es. Deploy -> Tests; Tests -> !Broken; Deploy</string>
+    <string name="solver_dimacs_label">Formula DIMACS CNF</string>
+    <string name="solver_dimacs_hint">p cnf 3 3\n1 -2 0\n2 3 0\n-1 -3 0</string>
+    <string name="solver_assumptions_label">Assunzioni opzionali</string>
+    <string name="solver_assumptions_hint_rules">Es. Deploy, !Broken</string>
+    <string name="solver_assumptions_hint_dimacs">Es. 1, -2</string>
+    <string name="solver_btn_verify">Verifica (CDCL + DRAT)</string>
+    <string name="solver_solving">Risoluzione in corso…</string>
+    <string name="solver_quick_examples">Esempi rapidi</string>
+    <string name="solver_stat_conflicts">Conflitti</string>
+    <string name="solver_stat_propagations">Propagazioni</string>
+    <string name="solver_stat_restarts">Restart</string>
+    <string name="solver_stat_learnts">Learnts</string>
+    <string name="solver_model_title">Assegnazioni del modello</string>
+    <string name="solver_drat_title">Traccia DRAT</string>
+    <string name="solver_drat_empty">Nessuna clausola appresa o conflitto a livello 0.</string>
+    <string name="solver_drat_copied">Traccia DRAT copiata negli appunti</string>
+    <string name="solver_error_empty">Inserisci almeno una regola o clausola valida.</string>
+    <string name="solver_unsat_hint">Formula insoddisfacibile: derivata la clausola vuota (0) nella prova DRAT.</string>
+    <string name="solver_sat_hint">Modello soddisfacente verificato su tutte le clausole.</string>
+    <string name="solver_empty_title">Motore Singularity pronto</string>
+    <string name="solver_empty_desc">Scrivi regole logiche (A -> B, A | !C) o carica una formula DIMACS CNF. Usa gli esempi rapidi sopra per testare subito CDCL e DRAT.</string>
+    <string name="solver_proof_saved">Salvato in last_proof.drat</string>
+
+    <!-- Index screen -->
+    <string name="index_input_label">Nota, evento o riga di log</string>
+    <string name="index_input_hint">Testo da memorizzare in SQLite WAL e indicizzare…</string>
+    <string name="index_btn_save">Salva &amp; Indicizza</string>
+    <string name="index_metrics_title">Metriche Stream (HLL + MinHash)</string>
+    <string name="index_metric_cardinality">Cardinalità stimata</string>
+    <string name="index_metric_fill">Fill factor</string>
+    <string name="index_metric_rank">Rank medio</string>
+    <string name="index_metric_active">Registri attivi</string>
+    <string name="index_rank_chart_title">Distribuzione rank HLL (p = 16, m = 65.536)</string>
+    <string name="index_rank_chart_empty">Aggiungi elementi per popolare i registri HyperLogLog.</string>
+    <string name="index_jaccard_title">Stima Jaccard (MinHash 128 seed)</string>
+    <string name="index_jaccard_a_hint">Testo o lista A (separati da riga)</string>
+    <string name="index_jaccard_b_hint">Testo o lista B (separati da riga)</string>
+    <string name="index_jaccard_btn">Confronta</string>
+    <string name="index_jaccard_vs_index">B = Indice corrente</string>
+    <string name="index_jaccard_result">Similarità stimata</string>
+    <string name="index_log_title">Log Conoscenza</string>
+    <string name="index_search_hint">Filtra log…</string>
+    <string name="index_empty_title">Nessun elemento indicizzato</string>
+    <string name="index_empty_desc">Aggiungi note, eventi o log sopra: verranno salvati localmente in SQLite WAL e sintetizzati in tempo reale nello sketch HyperLogLog e MinHash.</string>
+    <string name="index_filter_all">Tutti</string>
+    <string name="index_saved_snackbar">Salvato e indicizzato nello sketch</string>
+
+    <!-- History screen -->
+    <string name="history_title">Archivio Database WAL</string>
+    <string name="history_items_count">Elementi salvati</string>
+    <string name="history_runs_count">Esecuzioni SAT</string>
+    <string name="history_sat_rate">Tasso SAT</string>
+    <string name="history_journal_mode">Modalità WAL attiva</string>
+    <string name="history_precision_info">HLL p=16 · m=65.536 · MinHash 128</string>
+    <string name="history_runs_title">Storico Esecuzioni CDCL</string>
+    <string name="history_empty_title">Nessuna esecuzione SAT registrata</string>
+    <string name="history_empty_desc">Esegui una verifica dal tab Risolutore per archiviare clausole, statistiche e prove DRAT.</string>
+    <string name="history_btn_clear">Svuota archivio</string>
+    <string name="history_clear_dialog_title">Svuotare il database locale?</string>
+    <string name="history_clear_dialog_body">Tutti gli elementi, le esecuzioni SAT e gli sketch in memoria verranno eliminati definitivamente dal dispositivo.</string>
+    <string name="history_confirm">Elimina tutto</string>
+    <string name="history_cancel">Annulla</string>
+    <string name="history_clauses_label">Clausole CNF (JSON)</string>
+    <string name="history_rerun">Riesegui</string>
+    <string name="history_cleared_snackbar">Archivio svuotato e sketch azzerato</string>
+    <string name="history_btn_export">Esporta JSON</string>
+    <string name="cd_export_archive">Esporta archivio JSON</string>
+
+    <!-- Proof Verification, MUS Core & Model Enumeration -->
+    <string name="solver_model_verified">Modello verificato</string>
+    <string name="solver_proof_verified">Prova DRAT verificata</string>
+    <string name="solver_proof_invalid">Prova non verificata</string>
+    <string name="solver_mus_title">Nucleo Minimo UNSAT (MUS)</string>
+    <string name="solver_mus_desc">Queste regole da sole bastano a generare la contraddizione; le altre non influiscono sul conflitto.</string>
+    <string name="solver_mus_btn">Estrai nucleo UNSAT</string>
+    <string name="solver_mus_extracting">Estrazione nucleo…</string>
+    <string name="solver_alt_models_btn">Trova altri modelli (max 8)</string>
+    <string name="solver_alt_models_loading">Ricerca soluzioni…</string>
+    <string name="solver_alt_models_title">Soluzioni alternative trovate</string>
+    <string name="solver_unique_solution">Soluzione unica verificata: non esistono altri modelli.</string>
+    <string name="index_metric_stderr">Errore std HLL</string>
+</resources>
